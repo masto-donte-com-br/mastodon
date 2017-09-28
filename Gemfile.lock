@@ -716,6 +716,9 @@ GEM
       io-console (~> 0.5)
     request_store (1.7.0)
       rack (>= 1.4)
+    resolv (0.8.1)
+    resolv-replace (0.2.0)
+      resolv
     responders (3.2.0)
       actionpack (>= 7.0)
       railties (>= 7.0)
@@ -1049,6 +1052,7 @@ DEPENDENCIES
   rdf-normalize (~> 0.5)
   redcarpet (~> 3.6)
   redis (~> 5)
+  resolv-replace
   rqrcode (~> 3.0)
   rspec-github (~> 3.0)
   rspec-rails (~> 8.0)
