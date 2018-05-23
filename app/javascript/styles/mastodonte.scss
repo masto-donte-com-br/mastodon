@@ -1,0 +1,82 @@
+@use 'application';
+
+[data-color-scheme='dark'] {
+  /* Colors from the old theme */
+  --color-classic-base: #171f19;
+  --color-classic-primary: #28372c;
+  --color-classic-highlight: #1c9b67;
+  --color-classic-secondary: #9bc8ae;
+  --color-classic-yellow: #ccb419;
+  --color-classic-yellow-mellow: #918012;
+  --color-classic-base-lighter: #608469;
+  --color-theme-success: #79bd9a;
+  --color-theme-error: #df405a;
+  --color-theme-warning: #ff5050;
+
+  /* TEXT TOKENS */
+  --color-text-primary: var(--color-white);
+  --color-text-secondary: var(--color-classic-secondary);
+  --color-text-brand: var(--color-classic-highlight);
+  --color-text-tertiary: var(--color-classic-base-lighter);
+
+  /* BACKGROUND TOKENS */
+  --color-bg-primary: var(--color-classic-base);
+  --color-bg-secondary: var(--color-classic-primary);
+  --color-bg-tertiary: var(--color-classic-primary);
+  --color-bg-brand-base: var(--color-classic-secondary);
+  --color-bg-brand-soft: var(--color-classic-secondary);
+  --color-bg-brand-softest: var(--color-classic-primary);
+  --color-bg-brand-base-hover: var(--color-classic-highlight);
+  --color-border-primary: var(--color-classic-primary);
+  --color-border-brand-soft: var(--color-classic-highlight);
+
+  .icon-button {
+    --default-icon-color: var(--color-classic-yellow);
+
+    &.disabled {
+      color: var(--color-classic-yellow-mellow);
+    }
+  }
+}
+
+[data-color-scheme='light'] {
+  /* Colors carried over from the old theme */
+  --color-classic-base: #28372c;
+  --color-classic-primary: #9bc8ae;
+  --color-classic-highlight: #1c9b67;
+  --color-classic-secondary: #61d6b1;
+  --color-classic-yellow: #ccb419;
+  --color-classic-yellow-mellow: #918012;
+  --color-classic-base-lighter: #608468;
+  --color-theme-success: #79bd9a;
+  --color-theme-error: #df405a;
+  --color-theme-warning: #ff5050;
+
+  /* TEXT TOKENS */
+  --color-text-primary: var(--color-classic-base);
+  --color-text-secondary: var(--color-classic-base-lighter);
+  --color-text-brand: var(--color-classic-highlight);
+
+  /* BACKGROUND TOKENS */
+  --color-bg-primary: #f7faf7;
+  --color-bg-secondary: #e8f0ea;
+  --color-bg-tertiary: var(--color-classic-primary);
+  --color-bg-brand-base: var(--color-classic-highlight);
+  --color-bg-brand-soft: var(--color-classic-primary);
+  --color-bg-brand-base-hover: var(--color-classic-base);
+  --color-bg-brand-softest: var(--color-bg-secondary);
+  --color-border-primary: var(--color-classic-primary);
+  --color-border-brand-soft: var(--color-classic-highlight);
+
+  .icon-button {
+    --default-icon-color: var(--color-classic-yellow);
+
+    &.disabled {
+      color: var(--color-classic-yellow-mellow);
+    }
+  }
+}
+
+html.custom-scrollbars {
+  scrollbar-color: var(--color-classic-yellow) var(--color-bg-secondary);
+}
