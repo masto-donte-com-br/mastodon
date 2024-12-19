@@ -327,7 +327,7 @@
   "annual_report.summary.most_used_hashtag.used_count_public": "{name} incluiu esta hashtag em {count, plural, one {uma publicação} other {# publicações}}.",
   "annual_report.summary.new_posts.new_posts": "novas publicações",
   "annual_report.summary.percentile.text": "<topLabel>Isso lhe coloca no topo</topLabel><percentage></percentage><bottomLabel>de usuários de {domain}.</bottomLabel>",
-  "annual_report.summary.percentile.we_wont_tell_bernie": "Não contaremos ao Bernie.",
+  "annual_report.summary.percentile.we_wont_tell_bernie": "Não diremos nada pro Boulos.",
   "annual_report.summary.share_elsewhere": "Compartilhar em outro lugar",
   "annual_report.summary.share_message": "Eu obtive o arquétipo {archetype}!",
   "annual_report.summary.share_on_mastodon": "Compartilhar no Mastodon",
