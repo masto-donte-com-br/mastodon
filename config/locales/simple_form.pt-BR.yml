@@ -58,6 +58,8 @@ pt-BR:
         setting_aggregate_reblogs: Não mostrar novos impulsos para publicações que já foram impulsionadas recentemente (afeta somente os impulsos mais recentes)
         setting_always_send_emails: Normalmente, as notificações por e-mail não serão enviadas enquanto você estiver usando ativamente o Mastodon
         setting_boost_modal: Quando ativada, a função de impulsionar primeiro abrirá uma caixa de diálogo de confirmação onde você poderá alterar a visibilidade do seu impulsionamento.
+        setting_default_content_type_markdown: Ao escrever toots, assume que ele está usando Markdown para formatação de texto, a menos que especificado seja diferente
+        setting_default_content_type_plain: Ao escrever toots, assume que eles são textos simples sem formatação especial, a menos que esteja especificado de outra forma (comportamento padrão do Mastodon)
         setting_default_federation_html: Quando desativada, seus toots só são postados nessa instância por padrão.
         setting_default_quote_policy_private: Publicações exclusivas de seguidores criadas no Mastodon não podem ser citadas por outras pessoas.
         setting_default_quote_policy_unlisted: Quando as pessoas citarem você, suas publicações também ficarão ocultas da linha do tempo.
@@ -247,6 +249,9 @@ pt-BR:
         setting_boost_modal: Controlar a visibilidade dos impulsos
         setting_color_scheme: Esquema de cores
         setting_contrast: Contraste
+        setting_default_content_type: Formato padrão para toots
+        setting_default_content_type_markdown: Markdown
+        setting_default_content_type_plain: Texto sem formatação
         setting_default_federation: Permitir que meus toots cheguem em outras instâncias por padrão
         setting_default_language: Idioma dos toots
         setting_default_privacy: Visibilidade da publicação
