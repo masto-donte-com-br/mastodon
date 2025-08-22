@@ -58,6 +58,8 @@ en:
         setting_aggregate_reblogs: Do not show new boosts for posts that have been recently boosted (only affects newly-received boosts)
         setting_always_send_emails: Normally e-mail notifications won't be sent when you are actively using Mastodon
         setting_boost_modal: When enabled, boosting will first open a confirmation dialog in which you can change the visibility of your boost.
+        setting_default_content_type_markdown: When writing toots, assume they are using Markdown for rich text formatting, unless specified otherwise
+        setting_default_content_type_plain: When writing toots, assume they are plain text with no special formatting, unless specified otherwise (default Mastodon behavior)
         setting_default_federation_html: If unchecked, your toots will only be posted to this instance by default.
         setting_default_quote_policy_private: Followers-only posts authored on Mastodon can't be quoted by others.
         setting_default_quote_policy_unlisted: When people quote you, their post will also be hidden from trending timelines.
@@ -247,6 +249,9 @@ en:
         setting_boost_modal: Control boosting visibility
         setting_color_scheme: Color scheme
         setting_contrast: Contrast
+        setting_default_content_type: Default format for toots
+        setting_default_content_type_markdown: Markdown
+        setting_default_content_type_plain: Plain text
         setting_default_federation: Allow that my toots get to other instances by default
         setting_default_language: Posting language
         setting_default_privacy: Posting visibility

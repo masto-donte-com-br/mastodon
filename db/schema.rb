@@ -1197,6 +1197,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_08_12_154114) do
     t.text "media_descriptions", array: true
     t.bigint "ordered_media_attachment_ids", array: true
     t.string "poll_options", array: true
+    t.string "content_type"
     t.bigint "quote_id"
     t.boolean "sensitive"
     t.text "spoiler_text", default: "", null: false
@@ -1247,6 +1248,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_08_12_154114) do
     t.datetime "created_at", precision: nil, null: false
     t.datetime "deleted_at", precision: nil
     t.datetime "edited_at", precision: nil
+    t.string "content_type"
     t.datetime "fetched_replies_at"
     t.bigint "in_reply_to_account_id"
     t.bigint "in_reply_to_id"
