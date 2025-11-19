@@ -29,6 +29,7 @@
 #  in_reply_to_id               :bigint(8)
 #  poll_id                      :bigint(8)
 #  reblog_of_id                 :bigint(8)
+#  local_only                   :boolean
 #
 
 class Status < ApplicationRecord
@@ -154,6 +155,8 @@ class Status < ApplicationRecord
   }
   scope :without_empty_attachments, -> { where(ordered_media_attachment_ids: nil).or(where.not(ordered_media_attachment_ids: [])) }
 
+  scope :without_local_only, -> { where(local_only: [false, nil]) }
+
   after_create_commit :trigger_create_webhooks
   after_update_commit :trigger_update_webhooks
 
@@ -167,6 +170,8 @@ class Status < ApplicationRecord
   before_validation :set_reblog
   before_validation :set_conversation
   before_validation :set_local
+
+  before_create :set_locality
 
   around_create Mastodon::Snowflake::Callbacks
 
@@ -205,6 +210,10 @@ class Status < ApplicationRecord
 
   def local?
     attributes['local'] || uri.nil?
+  end
+
+  def local_only?
+    local_only
   end
 
   def in_reply_to_local_account?
@@ -468,6 +477,10 @@ class Status < ApplicationRecord
 
   def set_local
     self.local = account.local?
+  end
+
+  def set_locality
+    self.local_only = reblog.local_only if reblog?
   end
 
   def update_statistics
