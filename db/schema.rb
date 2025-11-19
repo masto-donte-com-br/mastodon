@@ -1237,6 +1237,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_06_11_150940) do
     t.string "uri"
     t.string "url"
     t.integer "visibility", default: 0, null: false
+    t.boolean "local_only"
     t.index ["account_id", "id", "visibility", "updated_at"], name: "index_statuses_20190820", order: { id: :desc }, where: "(deleted_at IS NULL)"
     t.index ["account_id"], name: "index_statuses_on_account_id"
     t.index ["conversation_id"], name: "index_statuses_on_conversation_id"
